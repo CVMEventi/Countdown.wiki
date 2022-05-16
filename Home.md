@@ -1,3 +1,3 @@
 Welcome to the Countdown wiki!
 
-- [API](APIs)
+- [HTTP APIs](HTTP-APIs)
