@@ -1,5 +1,3 @@
-# APIs
-
 Compatible with v0.0.15 and later.
 
 Default port `6565` (currently editable only in config file, not in UI)
