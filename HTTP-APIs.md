@@ -12,4 +12,6 @@ Default port `6565`
 | Reset command. If the timer is going it will reset only the time, if the timer is stopped it will reset the set time. | GET | `/<timer-id>/reset` |
 | Jog SET time command. Increment or decrement SET time (use negative values to decrement) | GET | `/<timer-id>/jog-set/<hours>/<minutes>/<seconds>` |
 | Jog CURRENT time command. Increment or decrement CURRENT time (use negative values to decrement) | GET | `/<timer-id>/jog-current/<hours>/<minutes>/<seconds>` |
+| Delete message | GET | `/message` |
+| Set message | GET | `/message/<message>` |
 | WebSocket endpoint. You can receive update events of status. See below for explanation | WS | `/ws` |
